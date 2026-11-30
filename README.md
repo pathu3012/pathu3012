@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Priyadharsan B. 👋
 
-<!--
-**pathu3012/pathu3012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.E. Computer Science Engineering (AI) Student
 
-Here are some ideas to get you started:
+🤖 Interested in Artificial Intelligence and AI Automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning:
+- Python
+- Generative AI
+- AI Agents
+- n8n Automation
+- Machine Learning
+
+🎯 Goal: Become an AI Engineer and build real-world AI applications.
+
+📌 Projects: Coming soon!
