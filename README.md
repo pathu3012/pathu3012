@@ -1,16 +1,22 @@
-# Hi, I'm Priyadharsan B. 👋
 
-🎓 B.E. Computer Science Engineering (AI) Student
+# Hi, I'm Priyadharsan 👋
 
-🤖 Interested in Artificial Intelligence and AI Automation.
+🎓 BE Computer Science Engineering (AI) Student
 
-🌱 Currently Learning:
-- Python
-- Generative AI
-- AI Agents
-- n8n Automation
-- Machine Learning
+### About Me
+- 🌱 Currently learning Python and Artificial Intelligence.
+- 🤖 Interested in Generative AI and AI Automation.
+- 💻 Building beginner projects and improving my coding skills.
+- 🎯 Aspiring AI Software Engineer.
 
-🎯 Goal: Become an AI Engineer and build real-world AI applications.
+### Skills
+- Python (Beginner)
+- Java (Learning)
+- GitHub
+- AI Tools
 
-📌 Projects: Coming soon!
+### Projects
+- AI-Projects – My Python and AI learning projects.
+
+### Goals
+To become an AI Software Engineer and build useful AI-powered applications.
